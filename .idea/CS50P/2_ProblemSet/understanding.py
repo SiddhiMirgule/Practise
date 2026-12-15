@@ -29,3 +29,12 @@ def camelToSnake(s):
     return str
 main()
 
+# the global keyword
+
+count = 10
+
+def update():
+    count = 20
+
+update()
+print(count)
